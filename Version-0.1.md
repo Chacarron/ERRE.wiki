@@ -1,0 +1,1 @@
+Primera actualizacion , hemos conseguido obtener los sprites del tablero y imprimirlo , cogiendo las filas y imprimiendolas , hemos subido los avances a meteor y iniciado el juego con un mensaje de bienvenida.
