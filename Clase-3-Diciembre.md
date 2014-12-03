@@ -1,0 +1,1 @@
+Hoy en la clase , hemos introducido los sprites de los aldeanos , hemos dividido la pieza en 9 secotres , hemos redimensionado los sprites y hemos creado una funcion para introducir los sprites de los aldeanos en cada sector del mapa 
