@@ -1,0 +1,1 @@
+Introducir codigo en el servidor para empezar la partida , hacer turnos para los jugadores y bloquear el teclado cuando no hay turno para ese jugador, hacer la coleccion para pedir las fases del turno de cada jugador , pedir ficha , colocarla y aldeano , cambiar las cooordenadas absolutas de pedir ficha 
